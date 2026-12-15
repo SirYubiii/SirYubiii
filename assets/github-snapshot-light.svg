@@ -78,29 +78,29 @@
     <text x="44" y="141" class="sans" font-size="10.5" font-weight="500" fill="#4A5B82" letter-spacing="0.5">PUBLIC REPOSITORY LANGUAGES</text>
     <rect x="44" y="152" width="536" height="10" rx="5" fill="#EAD1B5" />
     <g clip-path="url(#bar-clip-light)">
-      <rect x="44.0" y="152" width="184.7" height="10" fill="#44578C" />
-      <rect x="228.7" y="152" width="140.7" height="10" fill="#657CAF" />
-      <rect x="369.4" y="152" width="58.9" height="10" fill="#879CC7" />
-      <rect x="428.3" y="152" width="45.2" height="10" fill="#A6B7D9" />
-      <rect x="473.5" y="152" width="37.5" height="10" fill="#7D6A58" />
-      <rect x="511.0" y="152" width="69.0" height="10" fill="#B8A28B" />
+      <rect x="44.0" y="152" width="177.2" height="10" fill="#44578C" />
+      <rect x="221.2" y="152" width="135.0" height="10" fill="#657CAF" />
+      <rect x="356.2" y="152" width="56.6" height="10" fill="#879CC7" />
+      <rect x="412.8" y="152" width="43.3" height="10" fill="#A6B7D9" />
+      <rect x="456.1" y="152" width="37.2" height="10" fill="#7D6A58" />
+      <rect x="493.3" y="152" width="86.7" height="10" fill="#B8A28B" />
       <rect x="44" y="152" width="140" height="10" fill="url(#bar-sheen-light)" class="bar-sheen" />
     </g>
 
     <!-- Language Legend -->
     
       <rect x="44" y="177" width="9" height="9" rx="1.5" fill="#44578C" />
-      <text x="59" y="186" class="sans" font-size="11.5" font-weight="400" fill="#4A5B82">Jupyter Notebook 34.5%</text>
+      <text x="59" y="186" class="sans" font-size="11.5" font-weight="400" fill="#4A5B82">Jupyter Notebook 33.1%</text>
       <rect x="226" y="177" width="9" height="9" rx="1.5" fill="#657CAF" />
-      <text x="241" y="186" class="sans" font-size="11.5" font-weight="400" fill="#4A5B82">C# 26.2%</text>
+      <text x="241" y="186" class="sans" font-size="11.5" font-weight="400" fill="#4A5B82">C# 25.2%</text>
       <rect x="408" y="177" width="9" height="9" rx="1.5" fill="#879CC7" />
-      <text x="423" y="186" class="sans" font-size="11.5" font-weight="400" fill="#4A5B82">PHP 11.0%</text>
+      <text x="423" y="186" class="sans" font-size="11.5" font-weight="400" fill="#4A5B82">PHP 10.6%</text>
       <rect x="44" y="205" width="9" height="9" rx="1.5" fill="#A6B7D9" />
-      <text x="59" y="214" class="sans" font-size="11.5" font-weight="400" fill="#4A5B82">JavaScript 8.4%</text>
+      <text x="59" y="214" class="sans" font-size="11.5" font-weight="400" fill="#4A5B82">JavaScript 8.1%</text>
       <rect x="226" y="205" width="9" height="9" rx="1.5" fill="#7D6A58" />
-      <text x="241" y="214" class="sans" font-size="11.5" font-weight="400" fill="#4A5B82">ShaderLab 7.0%</text>
+      <text x="241" y="214" class="sans" font-size="11.5" font-weight="400" fill="#4A5B82">Python 6.9%</text>
       <rect x="408" y="205" width="9" height="9" rx="1.5" fill="#B8A28B" />
-      <text x="423" y="214" class="sans" font-size="11.5" font-weight="400" fill="#4A5B82">Other 12.9%</text>
+      <text x="423" y="214" class="sans" font-size="11.5" font-weight="400" fill="#4A5B82">Other 16.2%</text>
 
     <!-- Panel Divider -->
     <line x1="608" y1="28" x2="608" y2="236" stroke="#D4B898" stroke-width="1" />
@@ -135,7 +135,7 @@
         <text x="1140" y="196" class="sans" font-size="11.5" font-weight="400" fill="#4A5B82" text-anchor="end">Jul 1, 2026</text>
       </g>
 
-    <text x="1142" y="242" class="sans" font-size="11" font-weight="400" fill="#4A5B82" text-anchor="end">Auto-synced via GitHub Actions · 2026-12-14 UTC</text>
+    <text x="1142" y="242" class="sans" font-size="11" font-weight="400" fill="#4A5B82" text-anchor="end">Auto-synced via GitHub Actions · 2026-12-15 UTC</text>
     <circle cx="1153" cy="238.5" r="3" fill="#44578C" class="sync-dot" />
   </g>
 </svg>
