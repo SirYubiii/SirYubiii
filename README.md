@@ -60,11 +60,11 @@
   <img alt="Selected Work Animated Reel - TaniPlus, StudentOrientation IPB, and Ular Tangga IPB" src="./assets/selected-work-light.webp" width="100%">
 </picture>
 
-### Product & UI/UX
-
 <p align="center">
-  <a href="https://devpost.com/software/taniplus"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/taniplus-dark.webp"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/taniplus-light.webp"><img alt="TaniPlus - Garuda Hacks 7.0 UI/UX Design" src="./assets/cards/taniplus-light.webp" width="48.5%"></picture></a>&nbsp;&nbsp;<a href="https://studentorientation.ipb.ac.id"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/studentorientation-dark.webp"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/studentorientation-light.webp"><img alt="StudentOrientation and MySOC - OMB IPB 63 UI/UX" src="./assets/cards/studentorientation-light.webp" width="48.5%"></picture></a>
+  <sub><strong>Live links:</strong> <a href="https://devpost.com/software/taniplus">TaniPlus</a> · <a href="https://studentorientation.ipb.ac.id">StudentOrientation IPB</a> · <a href="https://zaddyyubiii.github.io/Ular-Tangga-IPB/">Ular Tangga IPB</a></sub>
 </p>
+
+### Product & UI/UX
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/ipb-preloved-dark.webp"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/ipb-preloved-light.webp"><img alt="IPB Preloved - Campus Marketplace UX" src="./assets/cards/ipb-preloved-light.webp" width="48.5%"></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/ormawa-sakarsakos-dark.webp"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/ormawa-sakarsakos-light.webp"><img alt="OrmawaEksekutif and Sakarsakos - PKU IPB 2025 UX" src="./assets/cards/ormawa-sakarsakos-light.webp" width="48.5%"></picture>
