@@ -60,48 +60,29 @@
   <img alt="Selected Work Animated Reel - TaniPlus, StudentOrientation IPB, and Ular Tangga IPB" src="./assets/selected-work-light.webp" width="100%">
 </picture>
 
-<table>
-  <tr>
-    <td valign="top" width="52%">
-      <h4>Product &amp; UI/UX</h4>
-      <p>
-        <a href="https://devpost.com/software/taniplus"><strong>TaniPlus</strong></a> (Garuda Hacks 7.0, Jul - Aug 2026)<br>
-        <sub>UI/UX design, user flows, and wireframes for an IoT precision agriculture platform.</sub>
-      </p>
-      <p>
-        <a href="https://studentorientation.ipb.ac.id"><strong>StudentOrientation IPB</strong></a> &amp; <strong>MySOC</strong> (OMB IPB 63, Jan - Jul 2026)<br>
-        <sub>Interface components, user flows, and wireframes for IPB University orientation portals.</sub>
-      </p>
-      <p>
-        <strong>IPB Preloved</strong> (Campus Marketplace, Jan - Jun 2026)<br>
-        <sub>Browsing, search, and product discovery flows for a student second-hand marketplace.</sub>
-      </p>
-      <p>
-        <strong>OrmawaEksekutif.com &amp; Sakarsakos.com</strong> (Dec 2024 - Aug 2025)<br>
-        <sub>Website layouts, visual assets, and UI components for student organization and housing platforms.</sub>
-      </p>
-    </td>
-    <td valign="top" width="48%">
-      <h4>Code Repositories</h4>
-      <p>
-        <a href="https://github.com/Zaddyyubiii/Proyek-Analisis-Data-Asah-by-Dicoding-"><code>Proyek-Analisis-Data-Asah-by-Dicoding-</code></a> (Jupyter, Python)<br>
-        <sub>Data analysis project built for Asah by Dicoding.</sub>
-      </p>
-      <p>
-        <a href="https://github.com/Zaddyyubiii/Ular-Tangga-IPB"><code>Ular-Tangga-IPB</code></a> (C#, WebGL · <a href="https://zaddyyubiii.github.io/Ular-Tangga-IPB/">Live Demo</a>)<br>
-        <sub>Interactive campus-themed board game deployed on GitHub Pages.</sub>
-      </p>
-      <p>
-        <a href="https://github.com/Zaddyyubiii/Project-Akhir-Metkuan"><code>Project-Akhir-Metkuan</code></a> (R)<br>
-        <sub>Quantitative methods final analysis repository.</sub>
-      </p>
-      <p>
-        <a href="https://github.com/Zaddyyubiii/rumah_sakit_crud"><code>rumah_sakit_crud</code></a> (PHP)<br>
-        <sub>Hospital records CRUD web application.</sub>
-      </p>
-    </td>
-  </tr>
-</table>
+### Product & UI/UX
+
+<p align="center">
+  <a href="https://devpost.com/software/taniplus"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/taniplus-dark.webp"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/taniplus-light.webp"><img alt="TaniPlus - Garuda Hacks 7.0 UI/UX Design" src="./assets/cards/taniplus-light.webp" width="48.5%"></picture></a>&nbsp;&nbsp;<a href="https://studentorientation.ipb.ac.id"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/studentorientation-dark.webp"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/studentorientation-light.webp"><img alt="StudentOrientation and MySOC - OMB IPB 63 UI/UX" src="./assets/cards/studentorientation-light.webp" width="48.5%"></picture></a>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/ipb-preloved-dark.webp"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/ipb-preloved-light.webp"><img alt="IPB Preloved - Campus Marketplace UX" src="./assets/cards/ipb-preloved-light.webp" width="48.5%"></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/ormawa-sakarsakos-dark.webp"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/ormawa-sakarsakos-light.webp"><img alt="OrmawaEksekutif and Sakarsakos - PKU IPB 2025 UX" src="./assets/cards/ormawa-sakarsakos-light.webp" width="48.5%"></picture>
+</p>
+
+### Code Repositories
+
+<p align="center">
+  <a href="https://github.com/Zaddyyubiii/Ular-Tangga-IPB"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/ular-tangga-dark.webp"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/ular-tangga-light.webp"><img alt="Ular-Tangga-IPB - C# WebGL Live Demo" src="./assets/cards/ular-tangga-light.webp" width="48.5%"></picture></a>&nbsp;&nbsp;<a href="https://github.com/Zaddyyubiii/Proyek-Analisis-Data-Asah-by-Dicoding-"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/asah-data-dark.webp"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/asah-data-light.webp"><img alt="Asah Data Analysis - Jupyter and Python" src="./assets/cards/asah-data-light.webp" width="48.5%"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Zaddyyubiii/Project-Akhir-Metkuan"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/metkuan-dark.webp"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/metkuan-light.webp"><img alt="Project-Akhir-Metkuan - R Quantitative Methods" src="./assets/cards/metkuan-light.webp" width="48.5%"></picture></a>&nbsp;&nbsp;<a href="https://github.com/Zaddyyubiii/rumah_sakit_crud"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/rumah-sakit-dark.webp"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/rumah-sakit-light.webp"><img alt="rumah_sakit_crud - PHP CRUD App" src="./assets/cards/rumah-sakit-light.webp" width="48.5%"></picture></a>
+</p>
+
+<p align="center">
+  <sub>Playable live demo: <a href="https://zaddyyubiii.github.io/Ular-Tangga-IPB/">zaddyyubiii.github.io/Ular-Tangga-IPB</a></sub>
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/dividers/rule-dark.svg">
