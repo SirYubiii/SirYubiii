@@ -73,15 +73,11 @@
 ### Code Repositories
 
 <p align="center">
-  <a href="https://github.com/Zaddyyubiii/Ular-Tangga-IPB"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/ular-tangga-dark.webp"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/ular-tangga-light.webp"><img alt="Ular-Tangga-IPB - C# WebGL Live Demo" src="./assets/cards/ular-tangga-light.webp" width="48.5%"></picture></a>&nbsp;&nbsp;<a href="https://github.com/Zaddyyubiii/Proyek-Analisis-Data-Asah-by-Dicoding-"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/asah-data-dark.webp"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/asah-data-light.webp"><img alt="Asah Data Analysis - Jupyter and Python" src="./assets/cards/asah-data-light.webp" width="48.5%"></picture></a>
+  <a href="https://github.com/Zaddyyubiii/Proyek-Analisis-Data-Asah-by-Dicoding-"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/asah-data-dark.webp"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/asah-data-light.webp"><img alt="Asah Data Analysis - Jupyter and Python" src="./assets/cards/asah-data-light.webp" width="48.5%"></picture></a>&nbsp;&nbsp;<a href="https://github.com/Zaddyyubiii/Project-Akhir-Metkuan"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/metkuan-dark.webp"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/metkuan-light.webp"><img alt="Project-Akhir-Metkuan - R Quantitative Methods" src="./assets/cards/metkuan-light.webp" width="48.5%"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Zaddyyubiii/Project-Akhir-Metkuan"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/metkuan-dark.webp"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/metkuan-light.webp"><img alt="Project-Akhir-Metkuan - R Quantitative Methods" src="./assets/cards/metkuan-light.webp" width="48.5%"></picture></a>&nbsp;&nbsp;<a href="https://github.com/Zaddyyubiii/rumah_sakit_crud"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/rumah-sakit-dark.webp"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/rumah-sakit-light.webp"><img alt="rumah_sakit_crud - PHP CRUD App" src="./assets/cards/rumah-sakit-light.webp" width="48.5%"></picture></a>
-</p>
-
-<p align="center">
-  <sub>Playable live demo: <a href="https://zaddyyubiii.github.io/Ular-Tangga-IPB/">zaddyyubiii.github.io/Ular-Tangga-IPB</a></sub>
+  <a href="https://github.com/Zaddyyubiii/rumah_sakit_crud"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/rumah-sakit-dark.webp"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/rumah-sakit-light.webp"><img alt="rumah_sakit_crud - PHP CRUD App" src="./assets/cards/rumah-sakit-light.webp" width="48.5%"></picture></a>
 </p>
 
 <picture>

@@ -703,13 +703,10 @@ def shared_styles() -> str:
 def render_card_html(
     theme: str,
     preview_html: str,
-    badge_text: str,
     title: str,
     right_label: str,
     preview_extra_class: str = "preview-grid-bg",
 ) -> str:
-    badge_len = len(badge_text)
-    badge_cls = "badge-1" if badge_len == 1 else ("badge-2" if badge_len == 2 else "badge-3")
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -726,7 +723,6 @@ def render_card_html(
     </div>
     <div class="footer">
       <div class="footer-left">
-        <div class="badge {badge_cls}">{badge_text}</div>
         <div class="card-title">{title}</div>
       </div>
       <div class="card-label">{right_label}</div>
@@ -1028,23 +1024,9 @@ def main():
     CARDS_DIR.mkdir(parents=True, exist_ok=True)
     SCRATCH_DIR.mkdir(parents=True, exist_ok=True)
 
-    if not ULAR_TANGGA_SRC.exists():
-        raise FileNotFoundError(f"Missing source screenshot: {ULAR_TANGGA_SRC}")
-
-    ular_uri = image_to_data_uri(ULAR_TANGGA_SRC)
-
     cards = [
         {
-            "slug": "ular-tangga",
-            "badge": "C#",
-            "title": "Ular-Tangga-IPB",
-            "label": "WebGL \u00b7 Live Demo",
-            "preview": preview_ular_tangga(ular_uri),
-            "extra_cls": "",
-        },
-        {
             "slug": "asah-data",
-            "badge": "PY",
             "title": "Asah Data Analysis",
             "label": "Jupyter \u00b7 Python",
             "preview": preview_asah_data(),
@@ -1052,7 +1034,6 @@ def main():
         },
         {
             "slug": "metkuan",
-            "badge": "R",
             "title": "Project-Akhir-Metkuan",
             "label": "R \u00b7 Quantitative",
             "preview": preview_metkuan(),
@@ -1060,7 +1041,6 @@ def main():
         },
         {
             "slug": "rumah-sakit",
-            "badge": "PHP",
             "title": "rumah_sakit_crud",
             "label": "PHP \u00b7 CRUD App",
             "preview": preview_rumah_sakit(),
@@ -1088,7 +1068,6 @@ def main():
                 html = render_card_html(
                     theme=theme,
                     preview_html=card["preview"],
-                    badge_text=card["badge"],
                     title=card["title"],
                     right_label=card["label"],
                     preview_extra_class=card["extra_cls"],

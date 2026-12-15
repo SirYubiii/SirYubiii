@@ -804,7 +804,6 @@ def build_card_html(card: dict, theme: str) -> str:
     </div>
     <div class="footer">
       <div class="footer-left">
-        <div class="badge">{card["badge"]}</div>
         <div class="title">{card["title"]}</div>
       </div>
       <div class="meta">{card["meta"]}</div>
@@ -819,8 +818,9 @@ def build_contact_sheet(slugs: list[str]) -> Path:
     pad = 24
     gap = 18
     header_h = 34
+    rows_count = max(1, (len(slugs) + 1) // 2)
     grid_w = CARD_W * 2 + gap
-    grid_h = CARD_H * 2 + gap
+    grid_h = CARD_H * rows_count + gap * (rows_count - 1)
     section_h = header_h + grid_h + pad * 2
     sheet_w = grid_w + pad * 2
     sheet_h = section_h * 2
@@ -858,40 +858,15 @@ def build_contact_sheet(slugs: list[str]) -> Path:
 def main():
     CARDS_DIR.mkdir(parents=True, exist_ok=True)
 
-    taniplus_uri = img_to_data_uri(WORK_SOURCES / "taniplus-banner.png")
-    studentorientation_uri = img_to_data_uri(WORK_SOURCES / "studentorientation-hero.png")
-
     cards = [
         {
-            "slug": "taniplus",
-            "badge": "UI",
-            "title": "TaniPlus",
-            "meta": "Garuda Hacks 7.0",
-            "preview_html": (
-                f'<img class="preview-photo" src="{taniplus_uri}" '
-                'style="object-position: center 50%;" alt="TaniPlus">'
-            ),
-        },
-        {
-            "slug": "studentorientation",
-            "badge": "UI",
-            "title": "StudentOrientation & MySOC",
-            "meta": "OMB IPB 63",
-            "preview_html": (
-                f'<img class="preview-photo" src="{studentorientation_uri}" '
-                'style="object-position: center top;" alt="StudentOrientation">'
-            ),
-        },
-        {
             "slug": "ipb-preloved",
-            "badge": "UX",
             "title": "IPB Preloved",
             "meta": "Campus Marketplace",
             "preview_html": build_ipb_preloved_preview(),
         },
         {
             "slug": "ormawa-sakarsakos",
-            "badge": "UX",
             "title": "OrmawaEksekutif & Sakarsakos",
             "meta": "PKU IPB \u00b7 2025",
             "preview_html": build_ormawa_sakarsakos_preview(),
