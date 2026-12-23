@@ -9,7 +9,7 @@
   <a href="mailto:ayubi300306@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pills/email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/pills/email-light.svg"><img alt="Email" src="./assets/pills/email-light.svg" height="34"></picture></a>&nbsp;
   <a href="https://agrisymphony.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pills/agrisymphony-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/pills/agrisymphony-light.svg"><img alt="Agrisymphony" src="./assets/pills/agrisymphony-light.svg" height="34"></picture></a>&nbsp;
   <a href="https://devpost.com/software/taniplus"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pills/taniplus-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/pills/taniplus-light.svg"><img alt="TaniPlus" src="./assets/pills/taniplus-light.svg" height="34"></picture></a>&nbsp;
-  <a href="https://github.com/Zaddyyubiii?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pills/repositories-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/pills/repositories-light.svg"><img alt="Repositories" src="./assets/pills/repositories-light.svg" height="34"></picture></a>
+  <a href="https://github.com/SirYubiii?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pills/repositories-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/pills/repositories-light.svg"><img alt="Repositories" src="./assets/pills/repositories-light.svg" height="34"></picture></a>
 </p>
 
 <picture>
@@ -61,7 +61,7 @@
 </picture>
 
 <p align="center">
-  <sub><strong>Live links:</strong> <a href="https://devpost.com/software/taniplus">TaniPlus</a> · <a href="https://studentorientation.ipb.ac.id">StudentOrientation IPB</a> · <a href="https://zaddyyubiii.github.io/Ular-Tangga-IPB/">Ular Tangga IPB</a></sub>
+  <sub><strong>Live links:</strong> <a href="https://devpost.com/software/taniplus">TaniPlus</a> · <a href="https://studentorientation.ipb.ac.id">StudentOrientation IPB</a> · <a href="https://siryubiii.github.io/Ular-Tangga-IPB/">Ular Tangga IPB</a></sub>
 </p>
 
 ### Product & UI/UX
@@ -73,11 +73,11 @@
 ### Code Repositories
 
 <p align="center">
-  <a href="https://github.com/Zaddyyubiii/Proyek-Analisis-Data-Asah-by-Dicoding-"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/asah-data-dark.webp"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/asah-data-light.webp"><img alt="Asah Data Analysis - Jupyter and Python" src="./assets/cards/asah-data-light.webp" width="48.5%"></picture></a>&nbsp;&nbsp;<a href="https://github.com/Zaddyyubiii/Project-Akhir-Metkuan"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/metkuan-dark.webp"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/metkuan-light.webp"><img alt="Project-Akhir-Metkuan - R Quantitative Methods" src="./assets/cards/metkuan-light.webp" width="48.5%"></picture></a>
+  <a href="https://github.com/SirYubiii/Proyek-Analisis-Data-Asah-by-Dicoding-"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/asah-data-dark.webp"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/asah-data-light.webp"><img alt="Asah Data Analysis - Jupyter and Python" src="./assets/cards/asah-data-light.webp" width="48.5%"></picture></a>&nbsp;&nbsp;<a href="https://github.com/SirYubiii/Project-Akhir-Metkuan"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/metkuan-dark.webp"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/metkuan-light.webp"><img alt="Project-Akhir-Metkuan - R Quantitative Methods" src="./assets/cards/metkuan-light.webp" width="48.5%"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Zaddyyubiii/rumah_sakit_crud"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/rumah-sakit-dark.webp"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/rumah-sakit-light.webp"><img alt="rumah_sakit_crud - PHP CRUD App" src="./assets/cards/rumah-sakit-light.webp" width="48.5%"></picture></a>
+  <a href="https://github.com/SirYubiii/rumah_sakit_crud"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/rumah-sakit-dark.webp"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/rumah-sakit-light.webp"><img alt="rumah_sakit_crud - PHP CRUD App" src="./assets/cards/rumah-sakit-light.webp" width="48.5%"></picture></a>
 </p>
 
 <picture>
@@ -110,7 +110,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/github-snapshot-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/github-snapshot-light.svg">
-  <img alt="Live GitHub Activity Snapshot for Zaddyyubiii" src="./assets/github-snapshot-light.svg" width="100%">
+  <img alt="Live GitHub Activity Snapshot for SirYubiii" src="./assets/github-snapshot-light.svg" width="100%">
 </picture>
 
 <p align="center">

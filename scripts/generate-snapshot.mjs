@@ -2,7 +2,7 @@ import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const USERNAME = process.env.GITHUB_USERNAME || 'Zaddyyubiii';
+const USERNAME = process.env.GITHUB_USERNAME || 'SirYubiii';
 const TOKEN = process.env.GITHUB_TOKEN || '';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -38,7 +38,7 @@ function formatDate(isoString, includeDay = true) {
 async function fetchGitHubJson(url) {
   const headers = {
     'Accept': 'application/vnd.github+json',
-    'User-Agent': 'Zaddyyubiii-Profile-Snapshot'
+    'User-Agent': 'SirYubiii-Profile-Snapshot'
   };
   if (TOKEN) {
     headers.Authorization = `Bearer ${TOKEN}`;
